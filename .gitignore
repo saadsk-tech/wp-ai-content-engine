@@ -1,0 +1,14 @@
+# Dependencies
+/vendor/
+/node_modules/
+
+# Environment & secrets — never commit API keys
+.env
+*.local
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
